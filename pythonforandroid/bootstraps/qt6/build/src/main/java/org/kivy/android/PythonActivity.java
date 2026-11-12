@@ -37,6 +37,8 @@ public class PythonActivity extends QtActivity {
     public static PythonActivity mActivity = null;
 
     public static native void nativeSetenv(String name, String value);
+    public static native void setNativeDescriptor(int fd);
+    public static native void releaseNativeDescriptor();
 
     public String getAppRoot() {
         return getFilesDir().getAbsolutePath() + "/app";
